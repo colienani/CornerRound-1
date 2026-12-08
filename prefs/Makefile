@@ -11,5 +11,5 @@ CornerRoundPrefs_PRIVATE_FRAMEWORKS = Preferences
 CornerRoundPrefs_CFLAGS = -fobjc-arc
 
 THEOS_PACKAGE_SCHEME = rootless
-
+include $(THEOS)/makefiles/common.mk
 include $(THEOS_MAKE_PATH)/bundle.mk
